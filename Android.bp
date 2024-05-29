@@ -24,7 +24,7 @@ rust_proc_macro {
     crate_name: "p9_wire_format_derive",
     cargo_env_compat: true,
     cargo_pkg_version: "0.2.3",
-    srcs: ["src/lib.rs"],
+    crate_root: "src/lib.rs",
     edition: "2015",
     rustlibs: [
         "libproc_macro2",
@@ -38,7 +38,7 @@ rust_test_host {
     crate_name: "p9_wire_format_derive",
     cargo_env_compat: true,
     cargo_pkg_version: "0.2.3",
-    srcs: ["src/lib.rs"],
+    crate_root: "src/lib.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
