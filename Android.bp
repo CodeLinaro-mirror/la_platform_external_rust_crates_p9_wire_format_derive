@@ -35,6 +35,7 @@ rust_proc_macro {
 
 rust_test_host {
     name: "p9_wire_format_derive_test_src_lib",
+    host_cross_supported: false,
     crate_name: "p9_wire_format_derive",
     cargo_env_compat: true,
     cargo_pkg_version: "0.2.3",
